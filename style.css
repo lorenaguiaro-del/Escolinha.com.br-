@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #FFF7ED;
+    color: #1F2937;
+    min-height: 100vh;
+    padding: 50px;
+}
+
+/* Subtítulos */
+h2 {
+    color: #27272A;
+    font-size: 25px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+
+/* Links */
+a {
+    display: inline-block;
+    text-decoration: none;
+    color: #FFFFFF;
+    background: #F97316;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 5px 5px 15px 0;
+    font-weight: 500;
+}
+
+
+/* Efeito ao passar o mouse */
+a:hover {
+    background: #EA580C;
+    box-shadow: 0 5px 12px rgba(234, 88, 12, 0.25);
+}
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+
+.card1 {
+    width: 350px;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+
+.card2 {
+    width: 350px;
+    padding: 30px;
+    background: #FFFFFF;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.titulo {
+    color: #EA580C;
+    font-size: 45px;
+    margin-bottom: 55px;
+    text-align: center;
+}
+
+
+.card1 a {
+    display: block;
+    margin: 10px auto;
+    width: 80%;
+}
+
+
+.card2 a {
+    display: block;
+    margin: 10px auto;
+    width: 80%;
+}
+
+
+.listar_professor {
+    color: #EA580C;
+    text-align: center;
+    font-size: 45px;
+}
+
+
+
+
+.tabela_professor {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    margin: 20px 0;
+}
+
+.tabela_professor th,
+.tabela_professor td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+
+.inicio {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+.formulario_professor {
+    text-align: center;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 35px;
+
+
+    background: white;
+    border-radius: 15px;
+
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+.formulario_professor button {
+    background: #F97316;
+    color: white;
+    border: none;
+    padding: 14px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.titulo_professor {
+    color: #EA580C;
+    font-size: 45px;
+    margin-bottom: 55px;
+    text-align: center;
+}
